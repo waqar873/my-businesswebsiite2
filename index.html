@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ch4 pratice</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        div{ width: 1344px;
+            background-color: aqua;
+        }
+        h1{
+            width: 1344px;
+            background-color: red;
+            color: white;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        h2{width: 1000px;
+            padding: 10px;
+            margin: 30px;
+            background-color: black;
+            color: white;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        span{ 
+            
+            display: inline;
+        }
+        span2{
+            background-color: blueviolet;
+        }
+        h3{ width: 300px;
+            height: 50;
+            background-color: red;
+
+        }
+        p{
+            background-color:  black;
+            color: white;
+        }
+        #i{
+            width: 300px;
+            height: 150px;
+        }
+        img{
+            width: 344;
+            background-position: center;
+        }
+        input.text{
+            text-align: center;
+        }
+        div.form{
+            margin-top: 30px;
+            margin-bottom: 10px;
+            margin-left: 200px;
+            margin-right: 200px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        .img{
+            background-color: black;
+            display: flex;
+            flex-wrap: wrap;
+        }
+        body{
+            display: flex;
+            flex-wrap:wrap;
+        }
+        
+    </style>
+</head>
+<body>
+    <div>
+        <!-- <video src="vid.mp4" controls autoplay loop></video>
+        <video src="video.mp4" controls autoplay loop></video> 
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/cQbFUJId0sk?si=_JZTYhQAo4H_4p4S" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <hr> -->
+        <h1>create a HTML form of a travel website to book a vacation</h1>
+        <h2>-----------------------------------------book your trip--------------------------------------------</h2>
+        <div class="form">
+        <form action="database.php">
+            <input type="text" name="Enter your Name" id="name"> Enter Name 
+            <br> <br>
+              <input type="email" name="Email" id="Email" > Enter Email
+              <br> <br>
+              <select name="destination" id="destination"> 
+                <option value="Islamabad">Islamabad</option>
+                <option value="Nathia Gali">Nathia Gali</option>
+                <option value="kashmir">Kashmir</option>
+                <option value="Muree">Muree</option>
+                <option value="Karachi">Karachi</option>
+                <option value="Lahore">Lahore</option>
+                <option value="Naran Kagan">Naran Kagan</option>
+              </select> Where are you going ?
+              <br> <br>
+
+                <input type="date" name="IDate" id="IDate" > Check-in-Date <br>
+                <input type="date" name="ODate" id="ODate"> Check-out-Date
+                <br> <br>
+
+                <select name="Adult" id="Adult">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select> Adult
+                <select name="Children" id="Children">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select> Children
+                <select name="Room" id="Room">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select> Room
+                <br>
+                <br> <br>
+                 
+                <input type="button" value="Next"  > 
+                <input type="button" value="Search" style="
+                border-top-width: 5px;
+                border-left-width: 5px;
+                border-right-width: 5px;
+                border-bottom-width: 5px;
+                margin-left: 200px;
+                width: 160px;
+                height: 25px;">
+                
+        </form> </div>
+    </div> <br>
+    <hr>
+    <div class="img">
+    <span>
+        <img src="islamabad.jpg "width="300" alt="">
+        <h3>ISLAMABAD</h3>
+        <p id="i"> the capital city of Pakistan, is one of the most beautiful cities in the South Asian region. Wide, tree-lined streets adorn the various sectors and zones of the city, making it accessible and spectacular</p>
+    </span> 
+    <span1 id="span">
+        <img src="nathia gali.jpeg" width="300"  alt="">
+        <h3>NATHIA GALI</h3>
+        <p id="i"> Nathia Gali is known for its picturesque beauty, lush green hills, pine forests, and pleasant climate. </p>
+    </span1> 
+    <div1 id="div0"> 
+        <img src="kashmir.jpg" width="300" alt="">
+        <h3>KASHMIR</h3>
+        <p id="i"> The natural beauty of Kashmir is sure to leave you awestruck. Kashmir is abound with rich flora. </p>
+    </div1> 
+    <div2 id="div1">
+        <img src="muree.jpg" width="300" alt="">
+        <h3>MUREE</h3>
+        <p id="i"> Murree is a serene hill station in northern Pakistan encapsulating extraordinary natural beauty. </p>
+    </div2> 
+    <div3 id="div2">
+        <img src="karachi.jpg" width="300" alt="">
+        <h3>KARACHI</h3>
+        <p id="i">There is no secret that Karachi city is the heart of Pakistan and economic backbone of the whole country.The city of lights. </p>
+    </div3>
+    <div4 id="div3">
+        <img src="lahore.webp" width="300"  alt="">
+        <h3>LAHORE</h3>
+        <p id="i">The beauty of Lahore- Lahore beautiful places often referred to as the heart of Pakistan, is a city that beautifully encapsulates the essence of the nation’s culture, history, and vibrancy.. </p>
+    </div4> 
+    <div5 id="div4">
+
+        <img src="naran kagan.jpg" width="300" alt="">
+        <h3>NARAN KAGAN</h3>
+        <p id="i">Naran Kaghan is a breathtakingly beautiful valley that attracts nature enthusiasts, adventure seekers, and those looking to escape the hustle and bustle of city life. </p>
+    </div5> </div>
+    
+    <!-- <hr>
+    <div>
+        <table>
+            <caption>Score of Players </caption>
+            <thead>
+            <tr>
+            <th>S.no</th>
+            <th>Player Name</th>
+            <th>Player Score</th>
+            <th>Balls</th>
+            <th>Country</th>
+        </tr>
+        <tr>
+            <td>01</td>
+            <td>Shahid Afiridi</td>
+            <td>56</td>
+            <td>23</td>
+            <td>Pakistan</td>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>02</td>
+            <td>Baber Azam</td>
+            <td>34</td>
+            <td>30</td>
+            <td>Pakistan</td>
+        </tr>
+        <tr>
+            <td>03</td>
+            <td>Rizwan</td>
+            <td>67</td>
+            <td>50</td>
+            <td>Pakistan</td>
+        </tr>
+        <tr>
+            <td>04</td>
+            <td>Iftikhar</td>
+            <td>50</td>
+            <td>45</td>
+            <td>Pakistan</td>
+        </tr>
+        <tr>
+            <td>05</td>
+            <td>Fakhar Zaman</td>
+            <td>70</td>
+            <td>60</td>
+            <td>Pakistan</td>
+        </tr>
+    </tbody>
+        </table>
+    </div> -->
+</body>
+</html>
